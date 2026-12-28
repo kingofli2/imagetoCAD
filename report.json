@@ -1,0 +1,119 @@
+{
+  "image": "input.png",
+  "size_px": [
+    322,
+    321
+  ],
+  "supersampling": 8,
+  "rendering": "Modelspace solid HATCH in file order, shell then holes, white background, origin bottom left, uniform scale by width, box downsampling. No outline strokes.",
+  "metrics": "sRGB channel MAE (0-255), mean CIEDE2000, grayscale Canny (sigma 1, thresholds 0.1/0.2), symmetric edge F1 within 1.5 px. Shapely validity per HATCH including holes, before ezdxf audit. Compare editable outlines to HATCH boundaries by coordinates and true color.",
+  "cases": [
+    {
+      "entities": {
+        "LWPOLYLINE": 142,
+        "HATCH": 123
+      },
+      "hatches": 123,
+      "lwpolylines": 142,
+      "invalid_exterior_flags": 0,
+      "missing_outlines": 0,
+      "extra_outlines": 0,
+      "outlines_without_truecolor": 0,
+      "holes": 19,
+      "colors": 6,
+      "hatch_vertices": 30471,
+      "open_hatch_paths": 0,
+      "skipped_hatches": 0,
+      "open_lwpolylines": 0,
+      "invalid_polygons": 5,
+      "invalid_by_handle": {
+        "34": "Self-intersection[48.0329725919964 97.1534513214807]",
+        "3C": "Self-intersection[67.9347038420501 38.3605134110936]",
+        "6D": "Self-intersection[17.9545899032844 91.7719668103255]",
+        "101": "Ring Self-intersection[21.4285714285714 34.1614906832298]",
+        "13D": "Self-intersection[56.0229748285102 0.62111801242236]"
+      },
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "failed_checks": [
+        "invalid_polygons"
+      ],
+      "passed": false,
+      "rgb_mae": 21.302422553743156,
+      "mean_delta_e00": 9.07833143700779,
+      "edge_precision": 0.9944503735325507,
+      "edge_recall": 0.689437386569873,
+      "edge_f1": 0.8143194372527692,
+      "name": "原有版本",
+      "dxf": "image_vtracer.dxf",
+      "width": 100.0,
+      "replay": "replay/replay_01.png"
+    },
+    {
+      "entities": {
+        "HATCH": 440,
+        "LWPOLYLINE": 474
+      },
+      "hatches": 440,
+      "lwpolylines": 474,
+      "invalid_exterior_flags": 0,
+      "missing_outlines": 0,
+      "extra_outlines": 0,
+      "outlines_without_truecolor": 0,
+      "holes": 34,
+      "colors": 12,
+      "hatch_vertices": 20666,
+      "open_hatch_paths": 0,
+      "skipped_hatches": 0,
+      "open_lwpolylines": 0,
+      "invalid_polygons": 0,
+      "invalid_by_handle": {},
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "failed_checks": [],
+      "passed": true,
+      "rgb_mae": 9.18628058022613,
+      "mean_delta_e00": 4.371192911204803,
+      "edge_precision": 0.9957607159679699,
+      "edge_recall": 0.950562613430127,
+      "edge_f1": 0.9726368627706728,
+      "name": "新版 · 精简轮廓",
+      "dxf": "ImageToCAD-Compact.dxf",
+      "width": 100.0,
+      "replay": "replay/replay_02.png"
+    },
+    {
+      "entities": {
+        "HATCH": 717,
+        "LWPOLYLINE": 762
+      },
+      "hatches": 717,
+      "lwpolylines": 762,
+      "invalid_exterior_flags": 0,
+      "missing_outlines": 0,
+      "extra_outlines": 0,
+      "outlines_without_truecolor": 0,
+      "holes": 45,
+      "colors": 12,
+      "hatch_vertices": 22651,
+      "open_hatch_paths": 0,
+      "skipped_hatches": 0,
+      "open_lwpolylines": 0,
+      "invalid_polygons": 0,
+      "invalid_by_handle": {},
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "failed_checks": [],
+      "passed": true,
+      "rgb_mae": 8.915246093019356,
+      "mean_delta_e00": 4.27128711362387,
+      "edge_precision": 0.9955409528279746,
+      "edge_recall": 0.9598548094373865,
+      "edge_f1": 0.9773722435163296,
+      "name": "新版 · 高细节",
+      "dxf": "ImageToCAD.dxf",
+      "width": 100.0,
+      "replay": "replay/replay_03.png"
+    }
+  ]
+}

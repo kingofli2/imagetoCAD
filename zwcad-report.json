@@ -1,0 +1,62 @@
+{
+  "application": "ZWCAD 2025",
+  "source_sha256": "F84F42D4DBE9166EA45CABB5E86B985DF7075DF3ACA38CA5EE30ED0721E9B980",
+  "dwg_reopened": true,
+  "dxf": {
+    "read_only": true,
+    "entities": 914,
+    "solid_hatches": 440,
+    "holes": 34,
+    "closed_polylines": 474,
+    "outline_vertices": 20666,
+    "fill_area": 9968.944099378888,
+    "rgb": [
+      "0F0707",
+      "259C96",
+      "283738",
+      "2EE4DB",
+      "781F2D",
+      "79C7FC",
+      "7F706F",
+      "C9A7AA",
+      "CBC8D0",
+      "D83856",
+      "F9F48A",
+      "FDF7F7"
+    ],
+    "fill_layers_initially_on": 12,
+    "edge_layers_initially_off": 12,
+    "layers_switched_and_restored": 24,
+    "geometry_sha256": "4059E94B7C4F2D626E7578083BA51326E5AA207ADA4F739CFC530EBBE1A189E3"
+  },
+  "dwg": {
+    "read_only": true,
+    "entities": 914,
+    "solid_hatches": 440,
+    "holes": 34,
+    "closed_polylines": 474,
+    "outline_vertices": 20666,
+    "fill_area": 9968.944099378888,
+    "rgb": [
+      "0F0707",
+      "259C96",
+      "283738",
+      "2EE4DB",
+      "781F2D",
+      "79C7FC",
+      "7F706F",
+      "C9A7AA",
+      "CBC8D0",
+      "D83856",
+      "F9F48A",
+      "FDF7F7"
+    ],
+    "fill_layers_initially_on": 12,
+    "edge_layers_initially_off": 12,
+    "layers_switched_and_restored": 24,
+    "geometry_sha256": "4059E94B7C4F2D626E7578083BA51326E5AA207ADA4F739CFC530EBBE1A189E3"
+  },
+  "dwg_sha256": "8ED1AB405BAE85B251F94D3721FD1C186D25B22AE66F19C922BDC1136D9091DC",
+  "source_unchanged": true,
+  "passed": true
+}
